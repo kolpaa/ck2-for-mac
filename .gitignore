@@ -1,0 +1,11 @@
+.DS_Store
+__pycache__/
+
+/dist/
+/README.txt
+/lib/Preview-*.tar.gz
+/lib/mod-4.0.sha256
+/preview/README.md
+/preview/build.py
+/preview/tools/
+/preview/App.swift

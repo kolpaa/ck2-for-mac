@@ -1,0 +1,4 @@
+#if defined(PDX_OPENGL) && defined(GL_EXT_gpu_shader4)
+#extension GL_EXT_gpu_shader4 : enable
+#define CT_CACHE
+#endif

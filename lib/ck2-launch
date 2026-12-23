@@ -1,0 +1,17 @@
+#!/bin/sh
+# Use SDL2's dynamic API to avoid the old macOS global keyboard check.
+base="$HOME/Library/Application Support/CK2 Launch Fix"
+sdl="$base/SDL2-2.32.10/SDL2.framework/Versions/A/SDL2"
+preview="$base/Preview-4.6.2"
+if [ -r "$sdl" ]; then
+    export SDL_DYNAMIC_API="$sdl"
+    # Preview re-exports this same SDL. Keep the original route on older Macs.
+    version=$(/usr/bin/sw_vers -productVersion)
+    if [ "${CK2_DISABLE_PREVIEW:-}" != 1 ] && [ "${version%%.*}" -ge 13 ] &&
+       [ -r "$preview/Preview.dylib" ] && [ -x "$preview/Apply" ]; then
+        export SDL_DYNAMIC_API="$preview/Preview.dylib"
+        # A failed or stale request must never prevent starting CK2.
+        "$preview/Apply" --launch "$@" || :
+    fi
+fi
+exec "${0%/*}/ck2" "$@"
