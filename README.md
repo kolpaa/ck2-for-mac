@@ -12,6 +12,17 @@ To remove the mod, quit CK2 and open `Uninstall.command`.
 
 ## Before and after
 
+### Map and character window
+
+| Without ClearText | With ClearText |
+| :---: | :---: |
+| ![Map of León with Alfonso VI's character window open](screenshots/map-before.png) | ![Map of León with Alfonso VI's character window and ClearText](screenshots/map-after.png) |
+| ![Alfonso VI's portrait and stats](screenshots/character-before.png) | ![Alfonso VI's portrait and stats with ClearText](screenshots/character-after.png) |
+
+*1440 × 850 · 1.1× UI scale*
+
+### Pause menu and tutorial
+
 | Without ClearText | With ClearText |
 | :---: | :---: |
 | ![Original pause menu](screenshots/menu-before.png) | ![Pause menu with ClearText](screenshots/menu-after.png) |

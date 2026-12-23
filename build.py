@@ -12,6 +12,8 @@ PREVIEW = f"Preview-{VERSION}"
 OUT = ROOT / "dist" / (RELEASE.replace(" ", "-") + ".zip")
 files = [
     "README.md", "screenshots/preview.jpg", "screenshots/map.jpg",
+    "screenshots/map-before.png", "screenshots/map-after.png",
+    "screenshots/character-before.png", "screenshots/character-after.png",
     "screenshots/menu-before.png", "screenshots/menu-after.png",
     "screenshots/tutorial-before.png", "screenshots/tutorial-after.png",
     "Install.command", "Uninstall.command",
@@ -35,7 +37,7 @@ for row in (ROOT / "lib/mod.sha256").read_text().splitlines():
     name = "mod/" + name
     assert sha256((ROOT / name).read_bytes()).hexdigest() == expected, name
     files.append(name)
-assert len(files) == len(set(files)) == 34
+assert len(files) == len(set(files)) == 38
 preview_manifest = (ROOT / "lib/preview.sha256").read_text().splitlines()
 assert sorted(preview_manifest) == sorted(
     f"{sha256((ROOT / 'lib' / name).read_bytes()).hexdigest()}  {name}"
