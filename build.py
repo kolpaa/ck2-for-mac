@@ -11,7 +11,10 @@ RELEASE = "CK2 for Mac"
 PREVIEW = f"Preview-{VERSION}"
 OUT = ROOT / "dist" / (RELEASE.replace(" ", "-") + ".zip")
 files = [
-    "README.md", "screenshots/preview.jpg", "screenshots/map.jpg", "Install.command", "Uninstall.command",
+    "README.md", "screenshots/preview.jpg", "screenshots/map.jpg",
+    "screenshots/menu-before.png", "screenshots/menu-after.png",
+    "screenshots/tutorial-before.png", "screenshots/tutorial-after.png",
+    "Install.command", "Uninstall.command",
     "lib/manage.zsh", "lib/steam.zsh", "lib/ck2-launch",
     "lib/defines.prefix", "lib/mod.sha256", "lib/mod-legacy.sha256",
     "lib/SDL-LICENSE.txt", "lib/SDL2-2.32.10.tar.gz",
@@ -32,7 +35,7 @@ for row in (ROOT / "lib/mod.sha256").read_text().splitlines():
     name = "mod/" + name
     assert sha256((ROOT / name).read_bytes()).hexdigest() == expected, name
     files.append(name)
-assert len(files) == len(set(files)) == 30
+assert len(files) == len(set(files)) == 34
 preview_manifest = (ROOT / "lib/preview.sha256").read_text().splitlines()
 assert sorted(preview_manifest) == sorted(
     f"{sha256((ROOT / 'lib' / name).read_bytes()).hexdigest()}  {name}"

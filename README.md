@@ -10,6 +10,17 @@ Sharper English text on Retina displays and a macOS launch fix for Crusader King
 
 To remove the mod, quit CK2 and open `Uninstall.command`.
 
+## Before and after
+
+| Original CK2 | With ClearText |
+| :---: | :---: |
+| ![Original pause menu](screenshots/menu-before.png) | ![Pause menu with ClearText](screenshots/menu-after.png) |
+| ![Original tutorial text](screenshots/tutorial-before.png) | ![Tutorial text with ClearText](screenshots/tutorial-after.png) |
+
+*1600 × 1200 · 2× UI scale*
+
+## UI Preview
+
 ![Resolution and UI scale controls in the CK2 launcher](screenshots/preview.jpg)
 
 ![Full-screen preview of Normandy with the character window open](screenshots/map.jpg)
