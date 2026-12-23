@@ -12,7 +12,7 @@ To remove the mod, quit CK2 and open `Uninstall.command`.
 
 ## Before and after
 
-| Original CK2 | With ClearText |
+| Without ClearText | With ClearText |
 | :---: | :---: |
 | ![Original pause menu](screenshots/menu-before.png) | ![Pause menu with ClearText](screenshots/menu-after.png) |
 | ![Original tutorial text](screenshots/tutorial-before.png) | ![Tutorial text with ClearText](screenshots/tutorial-after.png) |
