@@ -1,0 +1,7 @@
+*.command text eol=lf
+lib/** -text
+mod/** -text
+/preview export-ignore
+/tests export-ignore
+/.gitattributes export-ignore
+/.gitignore export-ignore
